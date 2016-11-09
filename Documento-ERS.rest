@@ -4,100 +4,88 @@
 Introducción
 =============
 
-CKAN es una herramienta para publicar portales de datos abiertos. Se puede comparar con `sistemas de gestión de contenido`_ (CMS, del inglés Content management system) como WordPress, pero con el enfoque en datos, en lugar de páginas y publicaciones de blog. En pocas palabras, permite administrar y publicar colecciones de datos. CKAN es usado por gobiernos locales y nacionales, institutos de investigación, y otras organizaciones que recopilan datos.
-
-Una vez que los datos son publicados, los usuarios pueden explorar y encontrar los datos que necesitan, e inclusive pre-visualizarlos en mapas, gráficas y tablas, independientemente de si sean desarrolladores, periodistas, investigadores, organizaciones de la sociedad civil, ciudadanos, o tu propio equipo.
-
 --------------------------------------------
 Propósito
 --------------------------------------------
 
-En CKAN los datos son publicados en unidades llamadas “datasets” o conjuntos de datos, p. ej. las estadísticas de crimen en una región, los montos de gasto de un departamento o agencia de gobierno, o lecturas de temperatura de diferentes estaciones meteorológicas. Cuando los usuarios busquen datos los resultados serán estos datasets.
-
-Un dataset contiene principalmente dos elementos:
-
-* Metadatos o información acerca de los datos, p. ej. el título, el publicador, la fecha, los formatos disponibles, licencia de uso, etc.
-* Recursos que contienen los datos. Un recurso puede ser un archivo de cualquier formato, como CSV, hojas de cálculo de Excel, XML, PDF, imágenes, `datos enlazados`_ (Linked Data en inglés) en formato RDF, etc. CKAN puede almacenar el recurso internamente o simplemente como un enlace a otra parte. Un dataset puede contener cualquier número de recursos, p. ej. diversos recursos pueden contener datos para diferentes años, o contener los mismos pero en diferentes formatos.
-
 ------------------------------------------------------
-Alcance
+Ámbito del Sistema
 ------------------------------------------------------
-
-
-
-
-
 
 ------------------------------------------------------
 Definiciones, Acrónimos y Abreviaciones
 ------------------------------------------------------
 
-
-
-
 ------------------------------------------------------
 Referencias
 ------------------------------------------------------
 
-
-
-
-
-
-
 ------------------------------------------------------
-Resumen
+Visión General del Documento
 ------------------------------------------------------
 
 
-
-
 =============
-Descripción
+Descripción General
 =============
 
+
+------------------------------------------------------
+Perspectiva del Producto
+------------------------------------------------------
 
 ------------------------------------------------------
 Funciones del Producto
 ------------------------------------------------------
 
-
 ------------------------------------------------------
 Características del Usuario
 ------------------------------------------------------
-
 
 ------------------------------------------------------
 Restricciones 
 ------------------------------------------------------
 
+------------------------------------------------------
+Suposiciones y Dependencias
+------------------------------------------------------
 
 ------------------------------------------------------
-Asunciones y Dependencias
+Requisitos Futuros
 ------------------------------------------------------
 
 
 
 =============
-Requerimientos Funcionales
+Requisitos Específicos
 =============
 
 
 ------------------------------------------------------
-Módulo 1
+Interfaces Externas
+------------------------------------------------------
+
+------------------------------------------------------
+Funciones
+------------------------------------------------------
+
+------------------------------------------------------
+Requisitos de Rendimiento
+------------------------------------------------------
+
+------------------------------------------------------
+Restricciones de Diseño
+------------------------------------------------------
+
+------------------------------------------------------
+Atributos del Sistema
+------------------------------------------------------
+
+------------------------------------------------------
+Otros Requisitos
 ------------------------------------------------------
 
 
-------------------------------------------------------
-Módulo 2
-------------------------------------------------------
-
-
-------------------------------------------------------
-Módulo 3
-------------------------------------------------------
-
-
-------------------------------------------------------
-Módulo 4
-------------------------------------------------------
+=============
+Apéndices
+=============
